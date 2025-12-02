@@ -1,0 +1,9 @@
+1-Instalar "postgresql-16-4.exe"
+	Este es el gestor de la base de datos.
+2-Ejecutar "Cargar Base de Datos.bat"
+	Este archivo se encarga de cargar la base de datos para poder utilizarla.
+3- Ejecutar "Setup.bat" como administrador.
+	Se encarga de configurar el software para iniciarlo y que inicie cada vez 	que se 	inicie el ordenador.	
+4- Para abrir el software puede ejecutar "Pactum Suite 1.0.exe" o abrir su navegador de preferencia y buscar "http://localhost:3000".
+
+NOTA: Si el software no está funcionando aún ejecute manualmante "Pactum-BackEnd-Start" y "Pactum-FrontEnd-Start".
